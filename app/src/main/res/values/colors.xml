@@ -1,0 +1,9 @@
+<resources>
+    <color name="kb_bg">#0F1419</color>
+    <color name="key_bg">#1C232B</color>
+    <color name="key_fn_bg">#161B22</color>
+    <color name="key_accent">#1D9BF0</color>
+    <color name="key_active">#2B7A78</color>
+    <color name="key_text">#E6EDF3</color>
+    <color name="key_border">#2D333B</color>
+</resources>
